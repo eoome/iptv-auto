@@ -1,39 +1,19 @@
 {
-  "updated": "2026-12-11 04:57:21",
-  "total": 357,
+  "updated": "2026-12-11 22:36:01",
+  "total": 313,
   "categories": {
     "央视频道": [
       {
-        "name": "CCTV5+",
-        "url": "http://120.76.248.139/live/bfgd/4200000246.m3u8"
-      },
-      {
-        "name": "CCTV8",
-        "url": "http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
-      },
-      {
-        "name": "CCTV12",
-        "url": "http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0"
+        "name": "CCTV3",
+        "url": "http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0"
       },
       {
         "name": "CCTV13",
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8"
       },
       {
-        "name": "CCTV13",
-        "url": "http://120.76.248.139/live/bfgd/4200000067.m3u8"
-      },
-      {
-        "name": "CCTV15",
-        "url": "http://120.76.248.139/live/bfgd/4200000133.m3u8"
-      },
-      {
         "name": "CCTV17",
-        "url": "http://120.76.248.139/live/bfgd/4200000204.m3u8"
-      },
-      {
-        "name": "CCTV17",
-        "url": "https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
+        "url": "https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bcb4af8ce1&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
       },
       {
         "name": "CCTV怀旧剧场",
@@ -64,10 +44,6 @@
         "url": "https://0472.org/hls/cgtna.m3u8"
       },
       {
-        "name": "CETV1",
-        "url": "http://120.76.248.139/live/bfgd/4200000135.m3u8"
-      },
-      {
         "name": "CCTV文化精品",
         "url": "https://live.264788.xyz/channel/yangshiwenhuajingpin?streamid=bc185d1ef1e528922e83efd845006277&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
       },
@@ -86,10 +62,6 @@
     ],
     "卫视频道": [
       {
-        "name": "北京卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000083.m3u8"
-      },
-      {
         "name": "东方卫视",
         "url": "http://bp-resource-dfl.bestv.cn/155/3/video.m3u8"
       },
@@ -98,40 +70,12 @@
         "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
       },
       {
-        "name": "东南卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000483.m3u8"
-      },
-      {
-        "name": "甘肃卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000119.m3u8"
-      },
-      {
         "name": "广东卫视",
         "url": "https://txmov2.a.kwimgs.com/upic/2023/01/26/09/BMjAyMzAxMjYwOTE3NDVfNzM5MzQzNzIyXzk0NjI1OTUwNTA3XzBfMw==_b_B81ddda927d33445d544befd008e60109.mp4"
       },
       {
         "name": "广东卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000092.m3u8"
-      },
-      {
-        "name": "广西卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000116.m3u8"
-      },
-      {
-        "name": "贵州卫视",
-        "url": "https://live.264788.xyz/channel/guizhouweishi?streamid=091bd59ea031989839c23459bb8cc9d4&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
-      },
-      {
-        "name": "海南卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000473.m3u8"
-      },
-      {
-        "name": "河北卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000108.m3u8"
-      },
-      {
-        "name": "湖北卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000102.m3u8"
+        "url": "http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0"
       },
       {
         "name": "湖南卫视",
@@ -143,31 +87,11 @@
       },
       {
         "name": "江西卫视",
-        "url": "http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0"
-      },
-      {
-        "name": "江西卫视",
         "url": "https://live.264788.xyz/channel/jiangxiweishi?streamid=555198f31caa33506ac6abb70d788959&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
       },
       {
         "name": "宁夏卫视",
         "url": "https://live.264788.xyz/channel/ningxiaweishi?streamid=1b2952717a920173e66d4a348f9dcb5c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
-      },
-      {
-        "name": "宁夏卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000118.m3u8"
-      },
-      {
-        "name": "农林卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000122.m3u8"
-      },
-      {
-        "name": "青海卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000111.m3u8"
-      },
-      {
-        "name": "山东卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000099.m3u8"
       },
       {
         "name": "山西卫视",
@@ -182,24 +106,12 @@
         "url": "https://live.264788.xyz/channel/shaanxiweishi?streamid=9dc887dba8ecb4e4143baf4f2373800c&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
       },
       {
-        "name": "深圳卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000100.m3u8"
-      },
-      {
         "name": "四川卫视",
         "url": "https://live.264788.xyz/channel/sichuanweishi4k?streamid=21be5901ee81559c827dc84e46f26452&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
       },
       {
         "name": "西藏卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000121.m3u8"
-      },
-      {
-        "name": "西藏卫视",
         "url": "https://live.264788.xyz/channel/xizangweishi?streamid=4b4e8ea919f1cfd5e43deed1d1675251&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
-      },
-      {
-        "name": "西藏卫视",
-        "url": "http://112.27.5.218:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=1&authid=0"
       },
       {
         "name": "新疆卫视",
@@ -211,35 +123,19 @@
       },
       {
         "name": "延边卫视",
-        "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8"
+        "url": "https://srs.iyb983.cn/video/CYS/index.m3u8"
       },
       {
         "name": "延边卫视",
         "url": "http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#"
       },
       {
-        "name": "延边卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000117.m3u8"
-      },
-      {
-        "name": "云南卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000482.m3u8"
-      },
-      {
         "name": "浙江卫视",
-        "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8"
-      },
-      {
-        "name": "浙江卫视",
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8"
+        "url": "http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8"
       },
       {
         "name": "浙江卫视",
         "url": "http://ali-vl.cztv.com/channels/lantian/channel001/360p.m3u8"
-      },
-      {
-        "name": "黑龙江卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000095.m3u8"
       },
       {
         "name": "内蒙古卫视",
@@ -248,10 +144,6 @@
       {
         "name": "内蒙古卫视",
         "url": "https://live.264788.xyz/channel/neimengguweishi?streamid=81a015dbecf3031d7d847b7a9b059f67&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
-      },
-      {
-        "name": "内蒙古卫视",
-        "url": "http://120.76.248.139/live/bfgd/4200000110.m3u8"
       },
       {
         "name": "人间卫视",
@@ -384,10 +276,6 @@
         "url": "https://live.metshop.top/huya/11342427"
       },
       {
-        "name": "沈腾电影",
-        "url": "https://live.metshop.top/huya/11601968"
-      },
-      {
         "name": "法政先锋",
         "url": "https://live.metshop.top/huya/23863804"
       },
@@ -396,16 +284,12 @@
         "url": "https://live.metshop.top/huya/29465851"
       },
       {
-        "name": "活佛济公3",
-        "url": "https://live.metshop.top/huya/23903123"
+        "name": "浙江教科影视",
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
       },
       {
         "name": "浙江教科影视",
         "url": "http://ali-vl.cztv.com/channels/lantian/channel004/360p.m3u8"
-      },
-      {
-        "name": "浙江教科影视",
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel004/1080p.m3u8"
       },
       {
         "name": "狄仁杰电影",
@@ -508,10 +392,6 @@
         "url": "https://live.metshop.top/huya/11601986"
       },
       {
-        "name": "辽宁影视剧",
-        "url": "http://120.76.248.139/live/bfgd/4200000070.m3u8"
-      },
-      {
         "name": "野蛮亲家",
         "url": "https://live.metshop.top/huya/23863796"
       },
@@ -546,30 +426,22 @@
         "url": "https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de"
       },
       {
-        "name": "新视觉",
-        "url": "http://120.76.248.139/live/bfgd/4200000249.m3u8"
+        "name": "四川科教",
+        "url": "http://182.150.115.21:8030/pcgacg/pcgacg_0.m3u8"
       }
     ],
     "儿童频道": [
       {
         "name": "浙江少儿",
-        "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8"
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
       },
       {
         "name": "浙江少儿",
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel008/1080p.m3u8"
-      },
-      {
-        "name": "七龙珠",
-        "url": "https://live.metshop.top/huya/11601966"
+        "url": "http://ali-vl.cztv.com/channels/lantian/channel008/360p.m3u8"
       },
       {
         "name": "中华小当家",
         "url": "https://live.metshop.top/huya/11342413"
-      },
-      {
-        "name": "名侦探柯南",
-        "url": "https://live.metshop.top/huya/30080236"
       },
       {
         "name": "哆啦A梦",
@@ -578,6 +450,10 @@
       {
         "name": "喜羊羊与灰太狼",
         "url": "https://live.metshop.top/huya/23865080"
+      },
+      {
+        "name": "海绵宝宝",
+        "url": "https://live.metshop.top/douyu/3949681"
       },
       {
         "name": "灌篮高手",
@@ -622,12 +498,12 @@
         "url": "https://stream.sun0769.com/dgrtv1/mp4tv1_800/index.m3u8"
       },
       {
-        "name": "中华特产",
-        "url": "http://120.76.248.139/live/bfgd/4200000158.m3u8"
-      },
-      {
         "name": "中国蓝新闻",
         "url": "http://ali-m-l.cztv.com/channels/lantian/channel009/1080p.m3u8"
+      },
+      {
+        "name": "乐至综合",
+        "url": "http://175.155.106.72:89/live1/live1.m3u8?zsicd"
       },
       {
         "name": "九台综合",
@@ -635,7 +511,7 @@
       },
       {
         "name": "云和新闻综合",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXyunhe1/720p.m3u8?zzhed"
       },
       {
         "name": "云霄综合",
@@ -655,11 +531,11 @@
       },
       {
         "name": "余姚姚江文化",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8?zzhed"
+        "url": "https://l.cztvcloud.com/channels/lantian/SXyuyao3/720p.m3u8"
       },
       {
         "name": "余姚新闻综合",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8?cWlkPSZzPTg3OWMwYmMyZDMzYTFhZGY3NDQxMjgyYTg1MmUzNTY0JmVzPTE3MDY2Nzc4NzMmdXVpZD0yMjdiY2MzNGNiNGY0MThlYjRiY2IxYzcwNmZjODNkMS02NzQ3NDY2NyZ2PTImYXM9MCZjZG5leF9pZD10eF9waG9uZV9saXZl"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao1/720p.m3u8"
       },
       {
         "name": "余姚综合",
@@ -667,11 +543,11 @@
       },
       {
         "name": "余杭未来E",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8?zzhed"
       },
       {
         "name": "余杭综合",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8?zzhed"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXyuhang1/720p.m3u8"
       },
       {
         "name": "兰溪新闻综合",
@@ -696,6 +572,10 @@
       {
         "name": "南宁都市生活",
         "url": "http://615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn/hls.nntv.cn/nnlive/WLSH_24.m3u8?sub_m3u8=true&edge_slice=true&user_session_id=2598844eaee8a4265e706fc14b3fc11d"
+      },
+      {
+        "name": "古县综合",
+        "url": "https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8?zshanxd"
       },
       {
         "name": "句容党建",
@@ -735,19 +615,15 @@
       },
       {
         "name": "嘉兴新闻综合",
-        "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8"
+        "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8"
       },
       {
         "name": "嘉兴新闻综合",
-        "url": "http://tvfile.jyrmt.cn:80/nmip-media/channellive/channel104452/playlist.m3u8"
+        "url": "http://live.zohi.tv/video/s10001-fztv-1/index.m3u8"
       },
       {
         "name": "嘉峪关综合",
         "url": "http://play.kankanlive.com/live/1720583434627241.m3u8"
-      },
-      {
-        "name": "四海钓鱼",
-        "url": "http://120.76.248.139/live/bfgd/4200000229.m3u8"
       },
       {
         "name": "固镇新闻",
@@ -760,6 +636,10 @@
       {
         "name": "太谷新闻综合",
         "url": "https://p2.vzan.com/slowlive/596867413819827251/live.m3u8?zbid=1725814272&amp;amp;tpid=1516989100&amp;amp;type=0"
+      },
+      {
+        "name": "安徽导视",
+        "url": "http://dspdhls.appcoo.com:8888/live/dspd/index.m3u8"
       },
       {
         "name": "定襄综合",
@@ -783,7 +663,7 @@
       },
       {
         "name": "平湖民生休闲",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8?zzhed"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXpinghu2/720p.m3u8"
       },
       {
         "name": "广安公共",
@@ -795,7 +675,11 @@
       },
       {
         "name": "广州综合",
-        "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=f0147ae6453a80f5989f382368b72aad&txTime=18d00acf487"
+        "url": "https://tencentplay.gztv.com/live/zonghes.m3u8?txSecret=439b0fd2cf766b363c93a59cbcbe1370&txTime=18d00acf488"
+      },
+      {
+        "name": "广州综合",
+        "url": "https://tencentplaybusiness.gztv.com/live/zonghes.m3u8"
       },
       {
         "name": "广德生活",
@@ -814,8 +698,8 @@
         "url": "http://l.cztvcloud.com/channels/lantian/SXqingyuan1/720p.m3u8?zzhed?"
       },
       {
-        "name": "开化国家公园",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXkaihua2/720p.m3u8"
+        "name": "延边2",
+        "url": "http://stream5.jlntv.cn/wq/playlist.m3u8"
       },
       {
         "name": "开化新闻综合",
@@ -834,16 +718,16 @@
         "url": "https://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc-1.m3u8"
       },
       {
+        "name": "敦化一套",
+        "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8"
+      },
+      {
         "name": "文成新闻综合",
         "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8"
       },
       {
         "name": "文成综合",
         "url": "http://l.cztvcloud.com/channels/lantian/SXwencheng1/720p.m3u8?zzhed?"
-      },
-      {
-        "name": "新昌新闻综合",
-        "url": "https://l.cztvcloud.com/channels/lantian/SXxinchang1/720p.m3u8"
       },
       {
         "name": "新昌生活",
@@ -870,12 +754,8 @@
         "url": "http://l.cztvcloud.com/channels/lantian/SXputuo1/720p.m3u8"
       },
       {
-        "name": "朝阳新闻综合",
-        "url": "http://120.76.248.139/live/bfgd/4200000282.m3u8"
-      },
-      {
         "name": "松阳综合",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8?zzhed?"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXsongyang1/720p.m3u8"
       },
       {
         "name": "梨园",
@@ -886,8 +766,8 @@
         "url": "http://l.cztvcloud.com/channels/lantian/SXwuyi1/720p.m3u8"
       },
       {
-        "name": "武进生活",
-        "url": "http://live.wjyanghu.com/live/CH2.m3u8"
+        "name": "武进新闻",
+        "url": "https://live.wjyanghu.com/live/CH1.m3u8"
       },
       {
         "name": "永嘉新闻综合",
@@ -927,7 +807,7 @@
       },
       {
         "name": "洞头综合",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8?zzhed?"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXdongtou1/720p.m3u8"
       },
       {
         "name": "津南一套",
@@ -939,7 +819,7 @@
       },
       {
         "name": "浙江公共新闻",
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel07/1080p.m3u8"
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8"
       },
       {
         "name": "浙江国际",
@@ -971,7 +851,7 @@
       },
       {
         "name": "浙江民生",
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/720p.m3u8"
+        "url": "http://ali-m-l.cztv.com/channels/lantian/channel06/1080p.m3u8"
       },
       {
         "name": "浙江民生休闲",
@@ -1007,11 +887,11 @@
       },
       {
         "name": "浙江钱江",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?"
       },
       {
         "name": "浙江钱江",
-        "url": "https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8?"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXyuyao2/720p.m3u8"
       },
       {
         "name": "浙江钱江都市",
@@ -1034,28 +914,12 @@
         "url": "https://jwcdnqx.hebyun.com.cn/live/qinghe1/1500k/tzwj_video.m3u8"
       },
       {
-        "name": "湖州公共民生",
-        "url": "http://hzcm-live.media.hugd.com/1e6b554b9ab74513958c0e1ffe664d22/9acaa7634309494cb29a85eb12136607.m3u8?auth_key=2272900830-9a2389b8bf4e49d580d4ad807423d326-0-ea78a5c7a678c436263582d368f5009e"
-      },
-      {
-        "name": "湖州文化娱乐",
-        "url": "http://hzcm-live.media.hugd.com/613c47f0ab0d4eaa98b21378d0db6ded/0051d31c9dd543a7825eea4e49675b2a.m3u8?auth_key=2277598059-0a5ebfa1c0dc4671b42a60810fc37039-0-fa625b7d1feab612062453c12e3c8887"
-      },
-      {
-        "name": "湖州新闻综合",
-        "url": "http://hzcm-live.media.hugd.com/3f5fa7d64c7c46a38c6bd8ad35e836cc/65128273761b4731ae53729ea6dcf932.m3u8?auth_key=2277598215-9d21c15111244bea8d298c361d31a72e-0-d031198f58d44b0e91ba2e3f3b188865"
-      },
-      {
         "name": "滦平新闻",
         "url": "http://jwplay.hebyun.com.cn/live/LPTV001/1500k/tzwj_video.m3u8"
       },
       {
         "name": "玛纳斯综合",
         "url": "http://218.84.127.245:1026/hls/main1/playlist.m3u8?zxinjd,"
-      },
-      {
-        "name": "环球旅游",
-        "url": "http://120.76.248.139/live/bfgd/4200000147.m3u8"
       },
       {
         "name": "璧山综合",
@@ -1083,7 +947,7 @@
       },
       {
         "name": "福建旅游",
-        "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=599c11c8b284751261b165f4d5765b36&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
+        "url": "https://live.264788.xyz/channel/fujianlvyou?streamid=8f26765ebf367079cef58c6b7752da1e&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk"
       },
       {
         "name": "缙云新闻综合",
@@ -1096,10 +960,6 @@
       {
         "name": "舒兰新闻综合",
         "url": "http://stream8.jlntv.cn/shulan/sd/live.m3u8?_upt=332db6421699196585"
-      },
-      {
-        "name": "苍南新闻综合",
-        "url": "https://l.cztvcloud.com/channels/lantian/SXcangnan1/720p.m3u8"
       },
       {
         "name": "苏州文化生活",
@@ -1126,12 +986,8 @@
         "url": "http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8?zsicd#http://file.ysxtv.cn/cms/videos/nmip-media/channellive/channel4/playlist.m3u8"
       },
       {
-        "name": "萧山新闻综合",
-        "url": "https://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8"
-      },
-      {
         "name": "萧山生活",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8?zzhed?"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXxiaoshan2/720p.m3u8"
       },
       {
         "name": "萧山综合",
@@ -1147,7 +1003,7 @@
       },
       {
         "name": "诸暨新闻综合",
-        "url": "https://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8"
+        "url": "http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8?zzhed"
       },
       {
         "name": "象山新闻综合",
@@ -1160,26 +1016,6 @@
       {
         "name": "辉南新闻综合",
         "url": "http://stream5.jlntv.cn/hn/sd/live.m3u8"
-      },
-      {
-        "name": "辽宁公共",
-        "url": "http://120.76.248.139/live/bfgd/4200000077.m3u8"
-      },
-      {
-        "name": "辽宁教育青少",
-        "url": "http://120.76.248.139/live/bfgd/4200000075.m3u8"
-      },
-      {
-        "name": "辽宁生活",
-        "url": "http://120.76.248.139/live/bfgd/4200000073.m3u8"
-      },
-      {
-        "name": "辽宁经济",
-        "url": "http://120.76.248.139/live/bfgd/4200000480.m3u8"
-      },
-      {
-        "name": "辽宁都市",
-        "url": "http://120.76.248.139/live/bfgd/4200000610.m3u8"
       },
       {
         "name": "遂昌综合",
@@ -1206,12 +1042,12 @@
         "url": "https://jwcdnqx.hebyun.com.cn/live/hdkj/1500k/tzwj_video.m3u8"
       },
       {
-        "name": "重庆汽摩",
-        "url": "http://120.76.248.139/live/bfgd/4200000168.m3u8"
-      },
-      {
         "name": "金川乡村",
         "url": "http://live.jinchuanrmt.com:90/live/jcxc.m3u8?zsicd"
+      },
+      {
+        "name": "金川新闻综合",
+        "url": "http://139.203.180.9:90/live/zhxw.m3u8"
       },
       {
         "name": "金川新闻综合",
@@ -1224,10 +1060,6 @@
       {
         "name": "镇江二套社会民生",
         "url": "http://zjtv-wshls.homecdn.com/live/2aa16.m3u8"
-      },
-      {
-        "name": "镇江新闻综合",
-        "url": "http://cm-wshls.homecdn.com/live/2aa50.m3u8"
       },
       {
         "name": "长子综合",
@@ -1263,7 +1095,7 @@
       },
       {
         "name": "龙游生活娱乐",
-        "url": "http://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8?zzhed"
+        "url": "https://l.cztvcloud.com/channels/lantian/SXlongyou2/720p.m3u8"
       }
     ],
     "纪录频道": [
@@ -1281,7 +1113,7 @@
       },
       {
         "name": "之江纪录",
-        "url": "http://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
+        "url": "https://ali-m-l.cztv.com/channels/lantian/channel012/1080p.m3u8"
       },
       {
         "name": "九台",
@@ -1298,10 +1130,6 @@
       {
         "name": "奎屯汉语",
         "url": "http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd"
-      },
-      {
-        "name": "敦化一套",
-        "url": "http://stream8.jlntv.cn/dhtv/playlist.m3u8?zjild"
       },
       {
         "name": "柳河",
@@ -1334,10 +1162,6 @@
       {
         "name": "磐石",
         "url": "http://stream5.jlntv.cn/ps/sd/live.m3u8?zjild"
-      },
-      {
-        "name": "纪实科教",
-        "url": "http://120.76.248.139/live/bfgd/4200000113.m3u8"
       },
       {
         "name": "舒兰新闻",
